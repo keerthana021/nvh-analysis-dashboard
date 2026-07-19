@@ -10,7 +10,5 @@ venv/
 # Raw source data (large; see README for how to re-fetch)
 data/raw/
 
-# SQLite data file (large binary; see README for how to regenerate)
-nvh_analysis.db
-
-# Power BI files are tracked in this repo (NVH_ANALYSIS_BOSCH_ASSISMENT.pbix, ~4MB)
+# SQLite data file and Power BI file are tracked in this repo
+# (nvh_analysis.db ~64MB, NVH_ANALYSIS_BOSCH_ASSISMENT.pbix ~4MB)

@@ -12,15 +12,13 @@ database, visualized in Power BI.
 open it in Power BI Desktop — no MySQL, no Python, no setup required.
 
 The rest of this README covers rebuilding the full pipeline from scratch
-(regenerating the database from source data, editing the model, refreshing
-the dashboard with new data). **That part is not a one-click download** —
-`nvh_analysis.db` (the SQLite source file) is intentionally excluded from
-this repo for size reasons, and this repo doesn't include the scripts that
-build it from the raw NHTSA/VCA/e-bike sources in the first place (that
-happened outside this repo). If you need the full pipeline reproducible
-from a clean checkout, the SQLite file needs to be added back or the
-raw-to-SQLite step needs to be written and included — happy to do either,
-just say which.
+(regenerating the MySQL database, editing the model, refreshing the
+dashboard with new data). `nvh_analysis.db` (the SQLite source file) is
+included in this repo, so `Setup` below works from a clean clone — the
+one thing not included is the script that originally built that SQLite
+file from the raw NHTSA/VCA/e-bike sources (that happened outside this
+repo), so regenerating `nvh_analysis.db` itself from scratch isn't
+currently reproducible, only re-loading it into MySQL is.
 
 ## Architecture
 
