@@ -13,5 +13,4 @@ data/raw/
 # SQLite data file (large binary; see README for how to regenerate)
 nvh_analysis.db
 
-# Power BI files (large binary, diffs poorly; consider Git LFS separately)
-*.pbix
+# Power BI files are tracked in this repo (NVH_ANALYSIS_BOSCH_ASSISMENT.pbix, ~4MB)

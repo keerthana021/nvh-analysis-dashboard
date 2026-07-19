@@ -5,6 +5,23 @@ eBike Systems internship project. Combines NHTSA complaint data, UK VCA
 vehicle certification data, and e-bike trip telemetry into a star-schema
 database, visualized in Power BI.
 
+## Quick start — just view the dashboard
+
+`NVH_ANALYSIS_BOSCH_ASSISMENT.pbix` in this repo has the data baked in
+(Power BI Import mode embeds a snapshot at save time). Download it and
+open it in Power BI Desktop — no MySQL, no Python, no setup required.
+
+The rest of this README covers rebuilding the full pipeline from scratch
+(regenerating the database from source data, editing the model, refreshing
+the dashboard with new data). **That part is not a one-click download** —
+`nvh_analysis.db` (the SQLite source file) is intentionally excluded from
+this repo for size reasons, and this repo doesn't include the scripts that
+build it from the raw NHTSA/VCA/e-bike sources in the first place (that
+happened outside this repo). If you need the full pipeline reproducible
+from a clean checkout, the SQLite file needs to be added back or the
+raw-to-SQLite step needs to be written and included — happy to do either,
+just say which.
+
 ## Architecture
 
 ```
